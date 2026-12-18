@@ -8,8 +8,12 @@ Capstone project for WesOnline's Applied Business Analytics using Power BI cours
 I cleaned and modelled the Igboho e-commerce data and built Sales and Operations dashboards. Sales grew 79% in 2018 through order volume, five categories drive 39% of revenue, delivery improved to 11.6 days while freight rose, and 78% of payments come by credit card.
 
 ## Dashboards
-![Sales](images/sales.png)
-![Operations](images/operations.png)
+sales.png
+<img width="938" height="539" alt="Screenshot 2026-12-18 013918" src="https://github.com/user-attachments/assets/a3619284-97a7-41d1-9ffe-5ba5cecdc4a3" />
+operations.png
+<img width="991" height="590" alt="Screenshot 2026-12-18 014026" src="https://github.com/user-attachments/assets/10c4752b-fba6-47a3-8435-e22e6bf50559" />
+
+
 
 ## What I did
 - Data cleaning in Power Query (removed about one million blank rows, handled blank delivery days)
