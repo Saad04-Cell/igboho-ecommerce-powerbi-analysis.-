@@ -11,7 +11,8 @@ I cleaned and modelled the Igboho e-commerce data and built Sales and Operations
 sales.png
 <img width="938" height="539" alt="Screenshot 2026-12-18 013918" src="https://github.com/user-attachments/assets/a3619284-97a7-41d1-9ffe-5ba5cecdc4a3" />
 operations.png
-<img width="991" height="590" alt="Screenshot 2026-12-18 014026" src="https://github.com/user-attachments/assets/10c4752b-fba6-47a3-8435-e22e6bf50559" />
+<img width="1001" height="577" alt="Screenshot 2026-12-18 014225" src="https://github.com/user-attachments/assets/41982216-f4d4-4233-8c82-ea7efebb9243" />
+
 
 
 
