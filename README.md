@@ -34,4 +34,4 @@ See the full report in this repository.
 No state field in the data; 2016 and 2018 are partial years.
 
 ## Author
-[saad Khadijat] | [LinkedIn link]
+[saad Khadijat] | [https://www.linkedin.com/in/khadijat-oluwatoyin-saad-a39a6b271]
