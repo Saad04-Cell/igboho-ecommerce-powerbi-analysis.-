@@ -2,7 +2,7 @@
 
 # Igboho E-Commerce Store: Sales and Operations Analysis with Power BI
 
-Capstone project for WesOnline's Applied Business Analytics using Power BI course.
+Applied Business Analytics using Power BI course.
 
 ## Summary
 I cleaned and modelled the Igboho e-commerce data and built Sales and Operations dashboards. Sales grew 79% in 2018 through order volume, five categories drive 39% of revenue, delivery improved to 11.6 days while freight rose, and 78% of payments come by credit card.
