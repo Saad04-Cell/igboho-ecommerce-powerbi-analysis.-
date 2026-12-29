@@ -1,4 +1,4 @@
-# igboho-ecommerce-powerbi-analysis.-
+
 
 # Igboho E-Commerce Store: Sales and Operations Analysis with Power BI
 
